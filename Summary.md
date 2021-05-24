@@ -1,1 +1,0 @@
-The project used baxter to deliver specific tasks. Baxter  robot  supports  education  program  and  numerous research. The robot is used to deploy an advanced robot manipulation  concept.  For  this  project,  Baxter  is  modified  to replace a toy block for a coke can and grab using a side approach.
