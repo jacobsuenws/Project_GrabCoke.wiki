@@ -1,1 +1,0 @@
-Welcome - Time to get started with the [Baxter Robot](https://www.rethinkrobotics.com/)
